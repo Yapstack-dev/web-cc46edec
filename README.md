@@ -1,6 +1,6 @@
 # web
 
-A single-page expense tracker. A form submits an amount and category via POST /expenses, and a list shows per-category totals from GET /expenses/totals, refreshed after each submission.
+A single-page expense tracker. A form submits an amount and category via POST /expenses. The page shows a list of expenses (amount and category) from GET /expenses and per-category totals from GET /expenses/totals. Both are refreshed after each submission.
 
 ## Usage
 
